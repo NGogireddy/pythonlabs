@@ -10,7 +10,7 @@ Link to the detailed three-month learning plan.
 
 | Week | Focus | Status | Deliverable |
 |------|-------|--------|-------------|
-| 01 | Quantum information reinforcement | Not Started | |
+| 01 | Quantum information reinforcement | Completed | |
 | 02 | Quantum teleportation | Not Started | |
 | 03 | Superdense coding | Not Started | |
 | 04 | CHSH and Bell inequality | Not Started | |
@@ -20,6 +20,9 @@ Links to significant implementations and experiments.
 
 ## 5. Key Learning Outcomes
 Important concepts and implementation patterns mastered.
+
+Teleportation Understanding video by IBM: https://quantum.cloud.ibm.com/learning/en/courses/basics-of-quantum-information/entanglement-in-action/introduction?utm_source=chatgpt.com
+
 
 ## 6. Open Questions and Areas to Revisit
 Concepts or implementation areas that need further attention.
